@@ -2,162 +2,221 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Akash Kumar - Web Developer</title>
+
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
+
+    <!-- Header -->
     <header>
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="header-container">
 
-        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </button>
+            <div class="logo">
+                <a href="#hero">Akash Kumar</a>
+            </div>
 
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
 
-        <div class="theme-switcher">
-            <label for="theme-toggle" class="switch-label">
-            <input type="checkbox" id="theme-toggle" class="switch-checkbox">
-            <span class="slider"></span>
-            </label>
+            <div class="header-right">
+
+                <div class="theme-switcher">
+                    <label for="theme-toggle" class="switch-label">
+                        <input type="checkbox" id="theme-toggle" class="switch-checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+
+            </div>
+
         </div>
     </header>
+
+
+    <!-- Hero Section -->
     <section id="hero">
         <div class="container">
+
             <h1>Akash Kumar</h1>
-            <p class="hero-subtitle">Creative Web Developer & UI/UX Enthusiast</p>
-            <p>I design and build beautiful, responsive, and user-friendly websites and applications.</p>
+
+            <p class="hero-subtitle">
+                Creative Web Developer & UI/UX Enthusiast
+            </p>
+
+            <p>
+                I design and build beautiful, responsive, and user-friendly
+                websites and applications.
+            </p>
+
         </div>
     </section>
+
+
+    <!-- About Section -->
     <section id="about">
+
         <div class="container">
+
             <h2>About Me</h2>
+
             <div class="about-content">
+
                 <div class="about-image">
-                    <img src="images/profile-picture.jpg.png" class="about-m" alt="A professional headshot of Akash">
+                    <img
+                        src="images/profile.jpg"
+                        alt="Professional photo of Akash Kumar"
+                    >
                 </div>
+
                 <div class="about-text">
-                    <p>Hello! I'm [Your Name], a passionate and creative web developer based in [Your City/Country]. My
-                        journey
-                        into the world of code began with a fascination for how elegant design and powerful technology
-                        could
-                        come together to create amazing digital experiences.
+
+                    <p>
+                        Hello! I'm Akash Kumar, a passionate web developer who
+                        enjoys creating modern and user-friendly websites.
+                        I am interested in web development, UI/UX design,
+                        and learning new technologies.
                     </p>
-                    <p>I specialize in front-end development, with a strong command of HTML, CSS, and JavaScript. I love
-                        bringing ideas to life in the browser and am always eager to learn new technologies and
-                        frameworks to
-                        enhance my skills. When I'm not coding, you can find me exploring the outdoors, reading a good
-                        book, or
-                        working on personal projects that challenge me to think outside the box.
+
+                    <p>
+                        I have experience with HTML, CSS, JavaScript and
+                        enjoy turning ideas into responsive web applications.
+                        I am continuously improving my skills by working on
+                        projects and exploring new technologies.
                     </p>
+
                 </div>
+
             </div>
 
-
         </div>
+
     </section>
 
+
+    <!-- Projects Section -->
     <section id="projects">
+
         <div class="container">
+
             <h2>My Projects</h2>
-            <div class="projects-container">
-                <div class="project-card">
-                    <img src="images/profile-picture.jpg.png" alt="A screenshot or mockup of Project One" class="project-image">
-                    <div class="project-info">
-                        <h3>Project One Title</h3>
-                        <p>
-                           A brief and compelling description of the project, highlighting the key technologies used and the problem it solves. Keep it to 2-3 sentences. 
-                        </p>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank">Live Demo</a>
-                        <a href="#" target="_blank">View Code</a>
-                    </div>
-                </div>
 
-            <div class="project-card">
-                    <img src="images/profile-picture.jpg.png" alt="A screenshot or mockup of Project One" class="project-image">
-                    <div class="project-info">
-                        <h3>Project One Title</h3>
-                        <p>
-                           A brief and compelling description of the project, highlighting the key technologies used and the problem it solves. Keep it to 2-3 sentences. 
-                        </p>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank">Live Demo</a>
-                        <a href="#" target="_blank">View Code</a>
-                    </div>
-                </div>
+            <!-- Projects will be added by JavaScript -->
+            <div class="projects-container"></div>
 
-                <div class="project-card">
-                    <img src="images/profile-picture.jpg.png" alt="A screenshot or mockup of Project One" class="project-image">
-                    <div class="project-info">
-                        <h3>Project One Title</h3>
-                        <p>
-                           A brief and compelling description of the project, highlighting the key technologies used and the problem it solves. Keep it to 2-3 sentences. 
-                        </p>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" target="_blank">Live Demo</a>
-                        <a href="#" target="_blank">View Code</a>
-                    </div>
-                </div>
-
-            </div>
         </div>
+
     </section>
 
+
+    <!-- Contact Section -->
     <section id="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p> Have a question or want to work together? Feel free to reach out!</p>
 
-            <form id="contact-form" action="https://formspree.io/f/xqeorpdw" method="POST">
-            <div> 
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" placeholder="Your Name" required>
-            </div> 
-            <div>
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="Your Email" required>
-            </div>
-            <div>
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-            </div>
-            <div id="form-status"></div>
-            <div>  
-                
-                <button type="submit">Send Message</button>
+        <div class="container">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have a question or want to work together?
+                Feel free to reach out!
+            </p>
+
+            <form
+                id="contact-form"
+                action="https://formspree.io/f/xqeorpdw"
+                method="POST"
+            >
+
+                <div>
+                    <label for="name">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your Name"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your Email"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Your Message"
+                        required
+                    ></textarea>
+                </div>
+
+                <div id="form-status"></div>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
             </form>
+
         </div>
+
     </section>
 
+
+    <!-- Footer -->
     <footer>
+
         <div class="container">
-            <p>&copy; 2026 Akash Kumar. All Rights Reserved.</p>
+
+            <p>
+                &copy; 2026 Akash Kumar. All Rights Reserved.
+            </p>
+
             <ul>
-                <li><a href="#" target="_blank">Github</a></li>
-                <li><a href="#" target="_blank">LinkedIn</a></li>
-                <li><a href="#" target="_blank">Instagram</a></li>
+                <li>
+                    <a href="#" target="_blank">GitHub</a>
+                </li>
+
+                <li>
+                    <a href="#" target="_blank">LinkedIn</a>
+                </li>
+
+                <li>
+                    <a href="#" target="_blank">Instagram</a>
+                </li>
             </ul>
+
         </div>
+
     </footer>
+
 </body>
 
 </html>
